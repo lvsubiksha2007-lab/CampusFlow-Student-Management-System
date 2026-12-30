@@ -1,8 +1,7 @@
  import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api/students";
-
+ const API_URL = "https://campusflow-backend-api-3r60.onrender.com/api/students";
 function App() {
   const [students, setStudents] = useState([]);
   const [page, setPage] = useState("dashboard");
